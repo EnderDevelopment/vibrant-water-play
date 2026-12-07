@@ -1,0 +1,14 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "colorblaster:green_water_balloon",
+      "menu_category": { "category": "equipment" }
+    },
+    "components": {
+      "minecraft:icon": { "textures": { "default": "colorblaster_green_water_balloon" } },
+      "minecraft:display_name": { "value": "Green Water Balloon" },
+      "minecraft:max_stack_size": 16
+    }
+  }
+}

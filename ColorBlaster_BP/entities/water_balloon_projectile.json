@@ -1,0 +1,52 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "colorblaster:water_balloon_projectile",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "colorblaster:red": { "minecraft:variant": { "value": 0 } },
+      "colorblaster:blue": { "minecraft:variant": { "value": 1 } },
+      "colorblaster:pink": { "minecraft:variant": { "value": 2 } },
+      "colorblaster:green": { "minecraft:variant": { "value": 3 } }
+    },
+    "components": {
+      "minecraft:collision_box": { "width": 0.25, "height": 0.25 },
+      "minecraft:physics": {},
+      "minecraft:pushable": { "is_pushable": false, "is_pushable_by_piston": true },
+      "minecraft:projectile": {
+        "on_hit": {
+          "impact_damage": { "damage": 0 },
+          "spawn_chance": {
+            "first_selector": "default",
+            "on_hit_spawn": [
+              {
+                "probability": 1.0,
+                "spawn_entity": "colorblaster:water_splash_effect",
+                "spawn_at_self": true
+              }
+            ]
+          },
+          "remove_on_hit": {},
+          "stick_in_ground": { "shake_time": 0 }
+        },
+        "power": 1.5,
+        "gravity": 0.03,
+        "uncertainty_base": 1,
+        "uncertainty_multiplier": 0,
+        "anchor": 1,
+        "offset": [0, -0.1, 0]
+      },
+      "minecraft:despawn": { "despawn_from_distance": {} }
+    },
+    "events": {
+      "colorblaster:set_red": { "add": { "component_groups": ["colorblaster:red"] } },
+      "colorblaster:set_blue": { "add": { "component_groups": ["colorblaster:blue"] } },
+      "colorblaster:set_pink": { "add": { "component_groups": ["colorblaster:pink"] } },
+      "colorblaster:set_green": { "add": { "component_groups": ["colorblaster:green"] } }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "colorblaster:water_splash_effect",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:collision_box": { "width": 0.1, "height": 0.1 },
+      "minecraft:physics": {},
+      "minecraft:timer": {
+        "time": 0.5,
+        "looping": false,
+        "time_down_event": { "event": "colorblaster:despawn" }
+      }
+    },
+    "events": {
+      "colorblaster:despawn": { "remove": {} }
+    }
+  }
+}

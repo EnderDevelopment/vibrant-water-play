@@ -1,0 +1,14 @@
+{
+  "resource_pack_name": "colorblaster",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "colorblaster_red_water_gun": { "textures": "textures/items/red_water_gun" },
+    "colorblaster_blue_water_gun": { "textures": "textures/items/blue_water_gun" },
+    "colorblaster_pink_water_gun": { "textures": "textures/items/pink_water_gun" },
+    "colorblaster_green_water_gun": { "textures": "textures/items/green_water_gun" },
+    "colorblaster_red_water_balloon": { "textures": "textures/items/red_water_balloon" },
+    "colorblaster_blue_water_balloon": { "textures": "textures/items/blue_water_balloon" },
+    "colorblaster_pink_water_balloon": { "textures": "textures/items/pink_water_balloon" },
+    "colorblaster_green_water_balloon": { "textures": "textures/items/green_water_balloon" }
+  }
+}
